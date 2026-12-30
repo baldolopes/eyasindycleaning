@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Eya's Cleaning Indianapolis</title>
+    <link rel="canonical" href="https://eyasindycleaning.com/about/" />
+    <meta name="description"
+        content="Meet the team behind Eya's Cleaning in Indianapolis, IN. Trusted by local restaurants and families for consistent residential and commercial cleaning.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Main Styles (Tailwind Compilado) -->
+    <link rel="stylesheet" href="/css/output.css">
+
+    <style>
+        .nav-glass {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+
+<body class="bg-brand-mint text-brand-navy font-['Plus_Jakarta_Sans']">
+
+    <!-- FLOATING CONTACT BUTTONS (Mobile Only) -->
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col gap-4 md:hidden">
+        <a href="#" data-whatsapp-link target="_blank" rel="noopener noreferrer" aria-label="Message us on WhatsApp"
+            class="bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform border-2 border-white">
+            <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                    d="M20.52 3.48A11.86 11.86 0 0012.05 0C5.49 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 005.72 1.46h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.17-3.43-8.43zm-8.47 18.3h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.76.99 1-3.66-.23-.38a9.86 9.86 0 01-1.51-5.25c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 012.9 7c0 5.46-4.44 9.89-9.9 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z" />
+            </svg>
+        </a>
+        <a href="#" data-phone-link aria-label="Call us"
+            class="bg-brand-royal text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform border-2 border-white">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+            </svg>
+        </a>
+    </div>
+
+    <!-- NAVIGATION -->
+    <div class="fixed top-2 left-0 right-0 z-50 px-2">
+        <header
+            class="max-w-7xl mx-auto nav-glass border border-brand-navy/10 rounded-2xl shadow-sm px-6 py-4 flex items-center justify-between">
+            <a href="/" class="flex items-center group">
+                <img src="/images/eyas-logo.webp" alt="Eya's Cleaning Indianapolis Logo"
+                    class="h-10 md:h-12 w-auto transition-transform duration-300 group-hover:scale-105" loading="eager">
+            </a>
+
+            <nav class="hidden md:flex space-x-8 items-center text-brand-navy">
+                <a href="/" class="font-semibold hover:text-brand-royal transition">Home</a>
+                <a href="/services/" class="font-semibold hover:text-brand-royal transition">Services</a>
+                <a href="/gallery/" class="font-semibold hover:text-brand-royal transition">Gallery</a>
+                <a href="/about/" class="font-bold text-brand-royal">About</a>
+                <a href="/careers/" class="font-semibold hover:text-brand-royal transition">Careers</a>
+                <a href="/contact/" class="font-semibold hover:text-brand-royal transition">Contact</a>
+                <a href="/contact/"
+                    class="bg-brand-royal text-white px-6 py-2.5 rounded-xl font-bold hover:bg-opacity-90 transition shadow-md">
+                    Get a Quote
+                </a>
+            </nav>
+
+            <button class="md:hidden p-2 text-brand-navy" id="mobile-menu-toggle" aria-label="Open menu">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </header>
+    </div>
+
+    <!-- MOBILE MENU OVERLAY -->
+    <div id="mobile-menu"
+        class="fixed inset-0 bg-brand-mint z-[100] flex flex-col items-center justify-center space-y-8 text-2xl font-bold text-brand-navy transition-transform duration-500 translate-x-full md:hidden">
+        <button id="mobile-menu-close" class="absolute top-6 right-6 text-brand-navy" aria-label="Close menu">
+            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+        </button>
+        <a href="/" class="hover:text-brand-royal">Home</a>
+        <a href="/services/" class="hover:text-brand-royal">Services</a>
+        <a href="/gallery/" class="hover:text-brand-royal">Gallery</a>
+        <a href="/about/" class="text-brand-royal">About</a>
+        <a href="/careers/" class="hover:text-brand-royal">Careers</a>
+        <a href="/contact/" class="hover:text-brand-royal">Contact</a>
+        <a href="/contact/" class="bg-brand-royal text-white px-10 py-4 rounded-2xl shadow-lg">Get a Quote</a>
+    </div>
+
+    <main class="pt-32 pb-20">
+        <!-- HERO / NUESTRA HISTORIA -->
+        <section class="px-4 max-w-7xl mx-auto mb-20">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-6">
+                    <span
+                        class="bg-brand-yellow text-brand-navy px-4 py-1.5 rounded-full text-xs font-extrabold uppercase tracking-widest mb-4 inline-block shadow-sm">
+                        Locally Owned • Indianapolis, IN
+                    </span>
+                    <h1 class="text-4xl md:text-5xl font-extrabold text-brand-navy mb-6 leading-tight">
+                        High-Standard Cleaning Built on Trust & Consistency
+                    </h1>
+                    <p class="text-lg text-brand-muted leading-relaxed mb-5">
+                        Founded in Indianapolis, <strong>Eya's Cleaning</strong> started with a simple mission: deliver
+                        spotless, reliable cleaning with a personal touch you won't find in big national franchises.
+                    </p>
+                    <p class="text-lg text-brand-muted leading-relaxed mb-8">
+                        Today, we are proud to care for both <strong>private homes across greater Indianapolis</strong>
+                        and <strong>busy local restaurants</strong>—where cleanliness, sanitation, and punctuality
+                        aren't optional, they are essential every single day.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="/contact/"
+                            class="bg-brand-coral text-brand-navy font-extrabold px-8 py-4 rounded-xl text-center hover:scale-105 transition shadow-lg">
+                            Request a Free Quote
+                        </a>
+                        <a href="/services/"
+                            class="bg-white border-2 border-brand-royal text-brand-royal font-bold px-8 py-4 rounded-xl text-center hover:bg-brand-royal hover:text-white transition">
+                            View Our Services
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Imagen destacada (usa una foto existente de tu carpeta /images/) -->
+                <div class="lg:col-span-6">
+                    <div class="bg-white p-3 rounded-3xl shadow-xl border border-brand-navy/10">
+                        <img src="/images/cleaning-home-service-eyas-indy.webp"
+                            alt="Eya's Cleaning team providing residential and restaurant cleaning in Indianapolis"
+                            class="w-full h-[400px] md:h-[460px] object-cover rounded-2xl" loading="eager">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRUEBA DE EXPERIENCIA: RESTAURANTES & RESIDENCIAL (#8EB9FC) -->
+        <section class="bg-brand-light border-y border-brand-navy/10 py-16 px-4 mb-20">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-brand-navy mb-4">
+                        Trusted by Homes & Local Hospitality
+                    </h2>
+                    <p class="text-brand-navy/90 text-lg">
+                        From cozy family living rooms to high-traffic dining spaces, our team brings the same level of
+                        discipline, care, and attention to detail.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Tarjeta Restaurantes / Comercial -->
+                    <div class="bg-white p-8 md:p-10 rounded-3xl border border-brand-navy/10 shadow-md">
+                        <span
+                            class="bg-brand-yellow text-brand-navy px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider inline-block mb-4">
+                            Hospitality & Commercial
+                        </span>
+                        <h3 class="text-2xl font-extrabold text-brand-navy mb-3">
+                            Restaurant-Grade Standards
+                        </h3>
+                        <p class="text-brand-muted leading-relaxed mb-4">
+                            We currently maintain <strong>Prime</strong> and a sister restaurant under the same
+                            ownership in the Indianapolis area. Keeping dining areas and commercial spaces spotless
+                            demands strict sanitization, dependability, and zero shortcuts.
+                        </p>
+                        <p class="text-brand-navy font-semibold text-sm">
+                            We bring that exact same commercial-grade care to every office and business we clean.
+                        </p>
+                    </div>
+
+                    <!-- Tarjeta Residencial -->
+                    <div class="bg-white p-8 md:p-10 rounded-3xl border border-brand-navy/10 shadow-md">
+                        <span
+                            class="bg-brand-mint text-brand-navy border border-brand-navy/15 px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider inline-block mb-4">
+                            Residential Cleaning
+                        </span>
+                        <h3 class="text-2xl font-extrabold text-brand-navy mb-3">
+                            Caring for Indy Families
+                        </h3>
+                        <p class="text-brand-muted leading-relaxed mb-4">
+                            Alongside our restaurant clients, we proudly serve homeowners throughout Indianapolis,
+                            Carmel, and Fishers. We treat every home with respect, using safe practices around your
+                            furniture, kids, and pets.
+                        </p>
+                        <p class="text-brand-navy font-semibold text-sm">
+                            Backed by our Same-Team Guarantee so you always see familiar, trusted faces.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NUESTROS VALORES -->
+        <section class="px-4 max-w-7xl mx-auto mb-20">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-brand-navy mb-4">
+                    Why Indianapolis Clients Choose Us
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-8 rounded-3xl border border-brand-navy/10 shadow-sm">
+                    <div
+                        class="w-12 h-12 bg-brand-light rounded-2xl flex items-center justify-center text-brand-navy font-extrabold text-xl mb-4">
+                        1
+                    </div>
+                    <h3 class="text-xl font-extrabold text-brand-navy mb-2">Same-Team Consistency</h3>
+                    <p class="text-brand-muted leading-relaxed">
+                        You get a dedicated team that learns your space and preferences, instead of rotating strangers
+                        every week.
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl border border-brand-navy/10 shadow-sm">
+                    <div
+                        class="w-12 h-12 bg-brand-yellow rounded-2xl flex items-center justify-center text-brand-navy font-extrabold text-xl mb-4">
+                        2
+                    </div>
+                    <h3 class="text-xl font-extrabold text-brand-navy mb-2">Transparent Checklists</h3>
+                    <p class="text-brand-muted leading-relaxed">
+                        We follow a clear digital checklist on every visit so you always know exactly what was cleaned.
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl border border-brand-navy/10 shadow-sm">
+                    <div
+                        class="w-12 h-12 bg-brand-light rounded-2xl flex items-center justify-center text-brand-navy font-extrabold text-xl mb-4">
+                        3
+                    </div>
+                    <h3 class="text-xl font-extrabold text-brand-navy mb-2">Licensed & Reliable</h3>
+                    <p class="text-brand-muted leading-relaxed">
+                        Punctual arrival, respectful communication in English and Spanish, and peace of mind on every
+                        job.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA FINAL -->
+        <section class="px-4 max-w-5xl mx-auto text-center">
+            <div class="bg-brand-navy text-white p-10 md:p-14 rounded-3xl shadow-xl">
+                <h2 class="text-3xl md:text-4xl font-extrabold mb-4">Let's Make Your Space Shine</h2>
+                <p class="text-slate-300 text-lg max-w-2xl mx-auto mb-8">
+                    Whether you own a home or a local business in Indianapolis, we'd love to put our team to work for
+                    you.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="/contact/"
+                        class="bg-brand-coral text-brand-navy font-extrabold text-lg px-8 py-4 rounded-xl hover:scale-105 transition shadow-lg">
+                        Get a Free Quote
+                    </a>
+                    <a href="/careers/"
+                        class="border-2 border-white text-white font-bold text-lg px-8 py-4 rounded-xl hover:bg-white hover:text-brand-navy transition">
+                        Join Our Team
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-brand-navy text-white pt-16">
+        <div class="max-w-7xl mx-auto px-4 pb-12 grid md:grid-cols-4 gap-12">
+            <div class="col-span-2 flex flex-col items-center md:items-start text-center md:text-left">
+                <a href="/" class="mb-6 block">
+                    <img src="/images/eyas-logo.webp" alt="Eya's Cleaning Logo"
+                        class="h-16 w-auto brightness-0 invert opacity-90">
+                </a>
+                <p class="text-slate-300 max-w-sm leading-relaxed">
+                    Serving the greater Indianapolis area with premium cleaning since 2024. Licensed, bonded, and
+                    insured.
+                </p>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6 uppercase text-brand-mint">Quick Links</h4>
+                <ul class="space-y-4 text-slate-300">
+                    <li><a href="/services/" class="hover:text-brand-yellow transition">Services</a></li>
+                    <li><a href="/careers/" class="hover:text-brand-yellow transition">Join Our Team</a></li>
+                    <li><a href="/contact/" class="hover:text-brand-yellow transition">Contact Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6 uppercase text-brand-mint">Contact</h4>
+                <address class="not-italic text-slate-300 space-y-2">
+                    <p>Indianapolis, IN</p>
+                    <p><a href="#" data-email-link class="hover:text-brand-yellow transition"></a></p>
+                    <p class="font-bold mt-4 text-white"><a href="#" data-phone-link data-phone-text
+                            class="hover:text-brand-yellow transition"></a></p>
+                    <p class="pt-1">
+                        <a href="#" data-whatsapp-link target="_blank" rel="noopener noreferrer"
+                            class="inline-flex items-center gap-2 text-brand-yellow font-semibold hover:underline transition">
+                            Chat on WhatsApp →
+                        </a>
+                    </p>
+                </address>
+            </div>
+        </div>
+
+        <!-- SUB-FOOTER CLARO Y COMPACTO -->
+        <div class="bg-brand-light text-brand-navy py-4">
+            <div class="max-w-7xl mx-auto px-4 text-center text-sm font-semibold">
+                <p>© 2026 Eya's Cleaning Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MAIN JS GLOBAL -->
+    <script src="/js/main.js"></script>
+</body>
+
+</html>

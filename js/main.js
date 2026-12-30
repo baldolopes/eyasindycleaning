@@ -2,7 +2,7 @@
 const SITE_CONFIG = {
     phoneDisplay: "(317) XXX-XXXX",
     phoneRaw: "1317XXXXXXX", // Sin espacios ni guiones, con código de país (1 para USA)
-    email: "eyascleaningindy@gmail.com",
+    email: "eyasindycleaning@gmail.com",
     whatsappMessage: "Hi Eya's Cleaning! I'd like a free quote."
 };
 
