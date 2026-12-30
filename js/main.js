@@ -1,3 +1,11 @@
+// --- CONFIGURACIÓN GLOBAL DE CONTACTO (Cambia el número aquí una sola vez) ---
+const SITE_CONFIG = {
+    phoneDisplay: "(317) XXX-XXXX",
+    phoneRaw: "1317XXXXXXX", // Sin espacios ni guiones, con código de país (1 para USA)
+    email: "eyascleaningindy@gmail.com",
+    whatsappMessage: "Hi Eya's Cleaning! I'd like a free quote."
+};
+
 document.addEventListener('DOMContentLoaded', () => {
 
     // --- 1. MENÚ MÓVIL ---
@@ -31,6 +39,22 @@ document.addEventListener('DOMContentLoaded', () => {
             heroSlides[currentHeroSlide].classList.add('active');
         }, 5000);
     }
+
+    // --- AUTO-COMPLETAR TELÉFONO, WHATSAPP Y CORREO EN TODO EL SITIO ---
+    document.querySelectorAll('[data-phone-text]').forEach(el => {
+        el.textContent = SITE_CONFIG.phoneDisplay;
+    });
+    document.querySelectorAll('[data-phone-link]').forEach(el => {
+        el.href = `tel:+${SITE_CONFIG.phoneRaw}`;
+    });
+    document.querySelectorAll('[data-whatsapp-link]').forEach(el => {
+        const msg = encodeURIComponent(SITE_CONFIG.whatsappMessage);
+        el.href = `https://wa.me/${SITE_CONFIG.phoneRaw}?text=${msg}`;
+    });
+    document.querySelectorAll('[data-email-link]').forEach(el => {
+        el.href = `mailto:${SITE_CONFIG.email}`;
+        if (!el.textContent.trim()) el.textContent = SITE_CONFIG.email;
+    });
 
     // --- 3. REVIEWS SLIDER ---
     const reviews = [
@@ -104,24 +128,4 @@ document.addEventListener('DOMContentLoaded', () => {
     revealElements.forEach(el => {
         revealObserver.observe(el);
     });
-});
-
-// Lógica para detectar el scroll y activar animaciones
-const revealElements = document.querySelectorAll('.reveal');
-
-const revealObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            // Cuando el elemento es visible, añade la clase 'active'
-            entry.target.classList.add('active');
-            // Deja de observar para que la animación solo ocurra una vez
-            revealObserver.unobserve(entry.target);
-        }
-    });
-}, {
-    threshold: 0.15 // Se activa cuando el 15% del elemento es visible
-});
-
-revealElements.forEach(el => {
-    revealObserver.observe(el);
 });
